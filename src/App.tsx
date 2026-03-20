@@ -32,7 +32,7 @@ export default function App() {
     {
       id: "1",
       role: "assistant",
-      content: "Welcome to the Endee Code Assistant. I'm here to help you navigate the Endee vector database repository and build high-performance AI applications. How can I assist you today?",
+      content: "Welcome to the AI Code Assistant. I'm here to help you navigate the Endee vector database repository and build high-performance AI applications. How can I assist you today?",
       timestamp: Date.now(),
     }
   ]);
